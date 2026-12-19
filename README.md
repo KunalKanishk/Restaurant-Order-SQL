@@ -100,4 +100,4 @@ A restaurant serving Italian, Mexican, Asian and American cuisine wants to know 
 
 ## 👤 Author
 
-**Your Name** · [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+**Kanishk** · 
